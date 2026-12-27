@@ -1,5 +1,7 @@
 <div align="center">
 
+![XIMIOX LAB institutional cover](https://raw.githubusercontent.com/ximiox-lab/.github/main/profile/assets/ximiox-lab-readme-cover.svg)
+
 # XIMIOX LAB
 
 ### Independent Research & Technology Laboratory
@@ -119,7 +121,7 @@ in each public repository.
 
 XIMIOX LAB es un laboratorio independiente de investigación
 y desarrollo tecnológico orientado a la exploración de sistemas
-matemáticos y computaciónales avanzados.
+matemáticos y computacionales avanzados.
 
 Promovemos la investigación reproducible, la verificación
 independiente, la innovación responsable y la colaboración
